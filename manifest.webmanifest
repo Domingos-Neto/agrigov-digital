@@ -1,5 +1,5 @@
 {
-  "background_color": "#f3f6ef",
+  "background_color": "#f2f7f4",
   "description": "Gestão compartilhada da secretaria municipal de Agricultura: produtores, associações, máquinas, carros-pipa, visitas técnicas, sementes, açudes e Seguro Safra, com mapa do município.",
   "display": "standalone",
   "icons": [
@@ -21,5 +21,5 @@
   "scope": ".",
   "short_name": "AgriGov",
   "start_url": ".",
-  "theme_color": "#1b5e20"
+  "theme_color": "#004d33"
 }
