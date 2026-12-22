@@ -1,7 +1,7 @@
 "use strict";
 /* AgriGov Digital: service worker. Cacheia SOMENTE o app shell.
    Nunca cacheia respostas da API nem fotos. */
-const CACHE_NAME = "agrigov-digital-shell-v2";
+const CACHE_NAME = "agrigov-digital-shell-v3";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icon.svg"];
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE_NAME).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
